@@ -51,7 +51,7 @@
 		"d3-scale": "^4.0.3",
 		"d3-shape": "^3.2.1",
 		"eslint": "^10.14.0",
-		"layerchart": "2.13.0",
+		"layerchart": "2.14.0",
 		"mode-watcher": "^1.1.0",
 		"oxfmt": "^0.80.0",
 		"oxlint": "^1.91.0",
@@ -70,5 +70,5 @@
 		"vite": "^8.3.6",
 		"vitest": "^5.1.0"
 	},
-	"packageManager": "pnpm@12.24.0"
+	"packageManager": "pnpm@12.25.1"
 }
