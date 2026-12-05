@@ -244,3 +244,10 @@ func TestCheckPing(t *testing.T) {
 	}
 	require.True(t, result.IsUp, "ping failed: %v", result.Error)
 }
+
+func TestCertDaysLeftExpiredWithinADay(t *testing.T) {
+	t.Parallel()
+
+	cert := &x509.Certificate{NotAfter: time.Now().Add(-12 * time.Hour)}
+	require.Nil(t, certDaysLeft(cert), "a certificate that expired 12 hours ago has no days left")
+}

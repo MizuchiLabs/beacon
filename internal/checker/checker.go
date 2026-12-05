@@ -258,11 +258,11 @@ func (c *Checker) checkDNS(ctx context.Context, host, server string) Result {
 // certDaysLeft returns whole days until the certificate expires, nil when it
 // is already expired.
 func certDaysLeft(cert *x509.Certificate) *int64 {
-	days := int64(time.Until(cert.NotAfter).Hours() / 24)
-	if days < 0 {
+	left := time.Until(cert.NotAfter)
+	if left < 0 {
 		return nil
 	}
-	return new(days)
+	return new(int64(left.Hours() / 24))
 }
 
 func failed(reason string, err error, responseTime int64) Result {
