@@ -88,3 +88,23 @@ func TestSlug(t *testing.T) {
 	assert.Equal(t, "incident", slug("!!!"))
 	assert.Len(t, []rune(slug("a very long title that keeps going and going and going on")), 50)
 }
+
+func TestAddUpdateReopenDropsResolvedAt(t *testing.T) {
+	t.Parallel()
+
+	dir := t.TempDir()
+	content := "id: db\ntitle: DB\nseverity: minor\nstatus: resolved\nstarted_at: 2025-01-01T00:00:00Z\nresolved_at: 2025-01-01T02:00:00Z\n"
+	require.NoError(t, os.WriteFile(filepath.Join(dir, "db.yaml"), []byte(content), 0o600))
+
+	path, err := AddUpdate(
+		dir,
+		"db",
+		IncidentUpdate{Message: "Back again", Status: "investigating", CreatedAt: time.Now()},
+	)
+	require.NoError(t, err)
+
+	inc, err := parseIncident(path)
+	require.NoError(t, err)
+	assert.Equal(t, "investigating", inc.Status)
+	assert.Nil(t, inc.ResolvedAt, "a reopened incident must not keep its old resolved_at")
+}

@@ -7,6 +7,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"slices"
 	"strings"
 	"time"
 	"unicode"
@@ -90,7 +91,9 @@ func AddUpdate(dir, id string, u IncidentUpdate) (string, error) {
 	if status := mappingValue(root, "status"); status != nil {
 		status.Value = u.Status
 	}
-	if resolved := mappingValue(root, "resolved_at"); resolved != nil && u.Status == "resolved" {
+	if u.Status != "resolved" {
+		deleteKey(root, "resolved_at")
+	} else if resolved := mappingValue(root, "resolved_at"); resolved != nil {
 		resolved.Value = u.CreatedAt.UTC().Format(time.RFC3339)
 	}
 
@@ -152,6 +155,15 @@ func mappingValue(m *yaml.Node, key string) *yaml.Node {
 		}
 	}
 	return nil
+}
+
+func deleteKey(m *yaml.Node, key string) {
+	for i := 0; i+1 < len(m.Content); i += 2 {
+		if m.Content[i].Value == key {
+			m.Content = slices.Delete(m.Content, i, i+2)
+			return
+		}
+	}
 }
 
 func slug(title string) string {
