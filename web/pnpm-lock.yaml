@@ -265,8 +265,8 @@ importers:
         specifier: ^10.14.0
         version: 10.16.0(jiti@2.7.0)
       layerchart:
-        specifier: 2.15.0
-        version: 2.15.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))
+        specifier: 2.16.0
+        version: 2.16.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))
       mode-watcher:
         specifier: ^1.1.0
         version: 1.1.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))
@@ -465,14 +465,14 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@layerstack/svelte-actions@1.0.1-next.20':
-    resolution: {integrity: sha512-OtFteDyvTUR6F7dSKPkpD/S77K7vbCHStApSlx8djJBxDKJHU3zxA4gYP6Z71Nc6HB/wLCfjZopkvxnMblbRRw==}
+  '@layerstack/svelte-actions@1.0.1-next.21':
+    resolution: {integrity: sha512-hAGhh7RIkp6rx+ICtMZIkQ8eoJTfGp8R4DoZkVp0Lsb5b20dpx/vorl5W6742s/2jkC9ZiFtUSfDUGMWdJGlUA==}
 
-  '@layerstack/svelte-state@0.1.0-next.25':
-    resolution: {integrity: sha512-K+SO4dYd2D9OSCnj92Ugo6i5OfVKZoHHA1DA7gs2ynigylRKInicniGI/OmRpp+002n3mhE/i2r3Kfctj8eAdw==}
+  '@layerstack/svelte-state@0.1.0-next.26':
+    resolution: {integrity: sha512-Jy5AHH3E1e6cQ8JoKH+NsVe0A2qbBf6/Mk25TzkYBC1lx4qpJSUruknfg4FZKTIvQotoT9XNxkCi/GNuhGNF9w==}
 
-  '@layerstack/utils@2.0.0-next.19':
-    resolution: {integrity: sha512-HyXCEz9pge4rFWklrSgFr3YIwdE1gP8WM6GPetmnKPDfYLF1/oetRFKI9FqiE+dw4brnULGPKJsVhjM3vQfD4A==}
+  '@layerstack/utils@2.0.0-next.20':
+    resolution: {integrity: sha512-/r2ufC9yNrUsT9/txwo8pUKnboQT8PiDaERMOhAcFU6GmmpGfd2kYT/s4JLCfbI4DMnoRzEalN6mfSdfvFAu0A==}
 
   '@lucide/svelte@1.88.0':
     resolution: {integrity: sha512-Qk8ryAov44f/WUUc1JHHdglzq13xzlI9yeqbsxCsOQ2Q3w5JrjXLLbI24CI9RLoLIIOhaG9T51sC0rc2AZUQOg==}
@@ -1886,8 +1886,8 @@ packages:
   keyv@5.6.0:
     resolution: {integrity: sha512-CYDD3SOtsHtyXeEORYRx2qBtpDJFjRTGXUtmNEMGyzYOKj1TE3tycdlho7kA1Ufx9OYWZzg52QFBGALTirzDSw==}
 
-  layerchart@2.15.0:
-    resolution: {integrity: sha512-aTqtBu8DuNiz0zIVdfNvud8Wzf2zNllFeyOMlkVukPGBzlGiC3sX8A5WdX6RXB8MIWPipuRNN34QSJrZcfMU0A==}
+  layerchart@2.16.0:
+    resolution: {integrity: sha512-yMQrqWaZsvtoQzObgk6wCOsv6Me6zLF6xDcp/gCot01vdQ+oCkhJlS8X7A4Cy4EqjDY1tuJO1YA9ndluLIjNGw==}
     peerDependencies:
       svelte: ^5.57.0
 
@@ -2701,17 +2701,17 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@layerstack/svelte-actions@1.0.1-next.20':
+  '@layerstack/svelte-actions@1.0.1-next.21':
     dependencies:
       '@floating-ui/dom': 1.8.0
-      '@layerstack/utils': 2.0.0-next.19
+      '@layerstack/utils': 2.0.0-next.20
       d3-scale: 4.0.3
 
-  '@layerstack/svelte-state@0.1.0-next.25':
+  '@layerstack/svelte-state@0.1.0-next.26':
     dependencies:
-      '@layerstack/utils': 2.0.0-next.19
+      '@layerstack/utils': 2.0.0-next.20
 
-  '@layerstack/utils@2.0.0-next.19':
+  '@layerstack/utils@2.0.0-next.20':
     dependencies:
       d3-array: 3.2.5
       d3-time: 3.1.1
@@ -3731,12 +3731,12 @@ snapshots:
     dependencies:
       '@keyv/serialize': 1.1.1
 
-  layerchart@2.15.0(svelte@5.60.2(@typescript-eslint/types@8.74.0)):
+  layerchart@2.16.0(svelte@5.60.2(@typescript-eslint/types@8.74.0)):
     dependencies:
       '@dagrejs/dagre': 2.0.4
-      '@layerstack/svelte-actions': 1.0.1-next.20
-      '@layerstack/svelte-state': 0.1.0-next.25
-      '@layerstack/utils': 2.0.0-next.19
+      '@layerstack/svelte-actions': 1.0.1-next.21
+      '@layerstack/svelte-state': 0.1.0-next.26
+      '@layerstack/utils': 2.0.0-next.20
       clsx: 2.1.1
       d3-array: 3.2.5
       d3-chord: 3.0.2
