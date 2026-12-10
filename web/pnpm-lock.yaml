@@ -187,10 +187,10 @@ importers:
     dependencies:
       '@fontsource-variable/manrope':
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.2
       '@fontsource-variable/victor-mono':
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.1
     devDependencies:
       '@hey-api/openapi-ts':
         specifier: ^0.99.0
@@ -230,7 +230,7 @@ importers:
         version: 4.3.5(vite@8.4.1(jiti@2.7.0))
       '@tanstack/svelte-query':
         specifier: ^6.3.11
-        version: 6.4.8(svelte@5.60.2(@typescript-eslint/types@8.74.0))
+        version: 6.4.9(svelte@5.60.2(@typescript-eslint/types@8.74.0))
       '@types/d3-scale':
         specifier: ^4.0.9
         version: 4.0.9
@@ -376,11 +376,11 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource-variable/manrope@5.3.0':
-    resolution: {integrity: sha512-6D5dgokHsWDDMtmXHznKa0hK229NN+1a4BLPmUCLqcO1Pw5EEhWY5RFt0AcXnVRAljFFPfRtLkJePQj6LSsV6g==}
+  '@fontsource-variable/manrope@5.3.2':
+    resolution: {integrity: sha512-j5bkPIJfdCdwLbeqxTn+/eCWEA5MYDC47nQTQI55OaXT6JfjjeHZpSkFpVsEVHaZC9DU63RITWnw0UDoro6raw==}
 
-  '@fontsource-variable/victor-mono@5.3.0':
-    resolution: {integrity: sha512-xwUwrQ17BEofW/X5jRAXKxtQ0AFaSwH2/CKq6+ZuGUTiA9pmaYchM/7RvlyNcnGjIYT67DoJZuIRp4xpMjyFEw==}
+  '@fontsource-variable/victor-mono@5.3.1':
+    resolution: {integrity: sha512-qUkk7/SsiSnyy7o+y7+P3TYg5RrlaujQXcwdNd24ktZbLP6wEycyhcZ6OvHqH0pWkPkZxfTSsmxvZUcYaTj9Tw==}
 
   '@hey-api/codegen-core@0.9.1':
     resolution: {integrity: sha512-s97jL1dgTMuiMHv2BZ1X4Tgd99Mf9GOvGdNqNcGwIMmnR+PgYNoraj4Zvp134MKsNCap/m7k0r0vKKnl56pj4w==}
@@ -1134,11 +1134,11 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@tanstack/query-core@5.108.5':
-    resolution: {integrity: sha512-jdRxvdXnM+BnmwRtKUjeSeML/Tqi/Nwe4tzMe9OtnQAZNGDe3fi2W2OeC3Tj1v77o5BtOEJQgjMKXVz+OOxKFQ==}
+  '@tanstack/query-core@5.108.6':
+    resolution: {integrity: sha512-HvF8gQzWHTd3rSQcY/0wa11qeeCXSd5AOiqzJGiE6tSnA81Y61/aEgt9j94FcBPscMNof+ViDnWPBCOOrxW2fw==}
 
-  '@tanstack/svelte-query@6.4.8':
-    resolution: {integrity: sha512-SE3/5UyAXdoiMc8KQrBPrHsd/ZLGK0wL96xFoZW1MFl1TISGfFABPCMq3KE9Ky6xqRIysx54mYzHMxdPL9GW6g==}
+  '@tanstack/svelte-query@6.4.9':
+    resolution: {integrity: sha512-ugSxLEePHF9amSz+K1ajG+PioZQVMKHTO0m10GQaScCup1ZqOBx0+UWHCZ9QuHoFKW+SCwtkGLSYSsDWEBhiMQ==}
     peerDependencies:
       svelte: ^5.25.0
 
@@ -2587,9 +2587,9 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource-variable/manrope@5.3.0': {}
+  '@fontsource-variable/manrope@5.3.2': {}
 
-  '@fontsource-variable/victor-mono@5.3.0': {}
+  '@fontsource-variable/victor-mono@5.3.1': {}
 
   '@hey-api/codegen-core@0.9.1':
     dependencies:
@@ -3087,11 +3087,11 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.4.1(jiti@2.7.0)
 
-  '@tanstack/query-core@5.108.5': {}
+  '@tanstack/query-core@5.108.6': {}
 
-  '@tanstack/svelte-query@6.4.8(svelte@5.60.2(@typescript-eslint/types@8.74.0))':
+  '@tanstack/svelte-query@6.4.9(svelte@5.60.2(@typescript-eslint/types@8.74.0))':
     dependencies:
-      '@tanstack/query-core': 5.108.5
+      '@tanstack/query-core': 5.108.6
       svelte: 5.60.2(@typescript-eslint/types@8.74.0)
 
   '@types/chai@5.2.3':
