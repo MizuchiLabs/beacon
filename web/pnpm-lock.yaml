@@ -186,11 +186,11 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/manrope':
-        specifier: ^5.3.0
-        version: 5.3.2
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource-variable/victor-mono':
-        specifier: ^5.3.0
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.1
     devDependencies:
       '@hey-api/openapi-ts':
         specifier: ^0.99.0
@@ -376,11 +376,11 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource-variable/manrope@5.3.2':
-    resolution: {integrity: sha512-j5bkPIJfdCdwLbeqxTn+/eCWEA5MYDC47nQTQI55OaXT6JfjjeHZpSkFpVsEVHaZC9DU63RITWnw0UDoro6raw==}
+  '@fontsource-variable/manrope@6.0.0':
+    resolution: {integrity: sha512-O4giCPekPifcPoOHtKctNVySRelMBhV90JWQr5hWvU/nwRndJ2vl18owMAxeGh4mn2FY2L4+nEyBKLt2wxm9nQ==}
 
-  '@fontsource-variable/victor-mono@5.3.1':
-    resolution: {integrity: sha512-qUkk7/SsiSnyy7o+y7+P3TYg5RrlaujQXcwdNd24ktZbLP6wEycyhcZ6OvHqH0pWkPkZxfTSsmxvZUcYaTj9Tw==}
+  '@fontsource-variable/victor-mono@6.0.1':
+    resolution: {integrity: sha512-/uYgt3MbjiPidyQcoboQALzR1j+gvaTzh2sq5c203KXdl9WYoJCuW55ZzqZeXUOoDVYelRKxulDhcku6vRxAzQ==}
 
   '@hey-api/codegen-core@0.9.1':
     resolution: {integrity: sha512-s97jL1dgTMuiMHv2BZ1X4Tgd99Mf9GOvGdNqNcGwIMmnR+PgYNoraj4Zvp134MKsNCap/m7k0r0vKKnl56pj4w==}
@@ -2591,9 +2591,9 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource-variable/manrope@5.3.2': {}
+  '@fontsource-variable/manrope@6.0.0': {}
 
-  '@fontsource-variable/victor-mono@5.3.1': {}
+  '@fontsource-variable/victor-mono@6.0.1': {}
 
   '@hey-api/codegen-core@0.9.1':
     dependencies:

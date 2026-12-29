@@ -23,8 +23,8 @@
 		"lint:fix": "oxlint --fix && eslint . --fix && tailwint --fix"
 	},
 	"dependencies": {
-		"@fontsource-variable/manrope": "^5.3.0",
-		"@fontsource-variable/victor-mono": "^5.3.0"
+		"@fontsource-variable/manrope": "^6.0.0",
+		"@fontsource-variable/victor-mono": "^6.0.0"
 	},
 	"devDependencies": {
 		"@hey-api/openapi-ts": "^0.99.0",
