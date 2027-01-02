@@ -12,7 +12,7 @@ require (
 	github.com/go-git/go-git/v5 v5.19.5
 	github.com/mizuchilabs/kata v0.2.1
 	github.com/mizuchilabs/sqlite-schema-diff v0.3.11
-	github.com/rs/cors v1.11.1
+	github.com/rs/cors v1.12.0
 	github.com/stretchr/testify v1.12.1
 	github.com/unrolled/secure v1.18.0
 	github.com/urfave/cli/v3 v3.17.1
